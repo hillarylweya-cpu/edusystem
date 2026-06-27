@@ -1,0 +1,41 @@
+# Backend
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/dist/
+backend/.DS_Store
+backend/npm-debug.log
+
+# Frontend
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/dist/
+frontend/build/
+frontend/.DS_Store
+frontend/npm-debug.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.sqlite
+*.db
+.env.db
+
+# Logs
+logs/
+*.log
+
+# Misc
+.env.example
+*.pem
+*.key
